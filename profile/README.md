@@ -4,6 +4,8 @@
 
 > Aiming to integrate robotics, design and creativity with a peculiar team
 
+[![ORION Mod demo](https://img.youtube.com/vi/dPrWPiwdorE/hqdefault.jpg)](https://www.youtube.com/watch?v=dPrWPiwdorE)
+
 ---
 
 ## 🌟 Who We Are
@@ -11,13 +13,18 @@
 We're a multidisciplinary team from Colombia blending **engineering**, **design**, and **production** to make robotics accessible and engaging.
 
 **The Team:**
-- 🔧 **Felipe** — Engineering & Development.
-- 🎨 **David** — Design & Visualization.
-- 📢 **Danna** — Production & Communication.
+
+- 📢 **Danna:** Production, Management & Communication.
+- 🔧 **Felipe:** Engineering & Development.
+- 🎨 **David:** Design & Visualization.
+
 
 **Our Robotics members:**
-- 🦾 **ORION** — Open-source Robot for Interaction Objectives and Navigation (ROS 2 Jazzy).
-- 🚗 **DiffDan** — Differential robot for ROS 2 (Humble).
+
+- 🦾 **[ORION:](https://github.com/DanielFLopez1620/orion_common)** Open-source Robot for Interaction Objectives and Navigation (ROS 2 Jazzy).
+- 🚗 **[DiffDan:](https://github.com/DanielFLopez1620/diff_robot_dan_ros)** Differential robot for ROS 2 (Humble).
+- 🧩 **EV3 ORION:** A custom EV3 version that resembles ORION robot (incoming).
+- 🤖 **Pico:** A custom version of the BD1 Head robot from MateoTechLab (incoming).
 
 ---
 
@@ -54,7 +61,7 @@ We're a multidisciplinary team from Colombia blending **engineering**, **design*
 📺 [YouTube Channel](https://www.youtube.com/@DFD_Workshop) — Bilingual robotics content (ES/EN) with YouTube Shorts  
 📖 [Wiki & Documentation](https://github.com/DFD-Workshop/vambrace_adventure/wiki) — Complete episode guides + installation instructions  
 🐙 [GitHub Repository](https://github.com/DFD-Workshop/vambrace_adventure) — Open-source hardware & firmware  
-📧 Contact: [dfd_team@protonmail.com](mailto:dfd_team@protonmail.com)
+📧 Contact: [dfd_team@protonmail.com](mailto:dfd_workshop@protonmail.com)
 
 ---
 
